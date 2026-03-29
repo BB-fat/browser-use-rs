@@ -11,6 +11,10 @@ A lightweight Rust library for browser automation via Chrome DevTools Protocol (
 - **MCP Integration** - Built-in Model Context Protocol server for AI-driven automation
 - **Simple API** - Easy-to-use tools for common browser operations
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/bb-fat-browser-use-rs).
+
 ## Installation
 
 ```bash
