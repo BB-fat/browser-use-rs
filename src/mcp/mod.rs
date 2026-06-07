@@ -24,7 +24,7 @@ fn convert_result(result: InternalToolResult) -> Result<CallToolResult, McpError
         Ok(CallToolResult::success(vec![Content::text(text)]))
     } else {
         let error_msg = result.error.unwrap_or_else(|| "Unknown error".to_string());
-        Err(McpError::internal_error(error_msg, None))
+        Ok(CallToolResult::error(vec![Content::text(error_msg)]))
     }
 }
 
